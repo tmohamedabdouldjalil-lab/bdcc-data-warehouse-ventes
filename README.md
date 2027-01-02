@@ -75,6 +75,8 @@ flowchart TB
 ```
 bdcc-data-warehouse-ventes/
 ├── README.md
+├── docs/
+│   └── documentation_technique.md
 └── sql/
     ├── creation_dw.sql
     ├── controles_qualite.sql
